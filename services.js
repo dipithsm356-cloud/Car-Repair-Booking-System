@@ -36,6 +36,6 @@ document.querySelectorAll(".book-btn").forEach(button => {
     button.addEventListener("click", () => {
         const selectedService = button.dataset.service;
         localStorage.setItem("selectedService", selectedService);
-        alert(`You selected: ${selectedService}\nYour service selection has been saved!`);
+        window.location.href = "booking.html";
     });
 });
