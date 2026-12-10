@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#a9abaa">
+    <title>Our Services | AutoCare</title>
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="AutoCare home">Auto<span>Care</span></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html" class="active" aria-current="page">Services</a>
+            <a href="index.html#booking">Book Now</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="showcase">
+        <section class="services" aria-labelledby="services-title">
+            <div class="intro">
+                <div class="intro-copy">
+                    <p class="eyebrow">CAR CARE, MADE SIMPLE</p>
+                    <h1 id="services-title">Services that<br>we <em>provide</em></h1>
+                    <p class="intro-description">From routine maintenance to major repairs, we've got your car covered with reliable and friendly service.</p>
+                    <button class="see-all" type="button">See all services</button>
+                </div>
+
+                <svg class="route-art" viewBox="0 0 620 230" fill="none" aria-hidden="true">
+                    <path d="M1 22h180c28 0 48 20 48 48v10c0 29 20 49 49 49h90c30 0 49-20 49-49V70c0-28 20-48 49-48h153"/>
+                    <path d="M64 130h141c29 0 49-20 49-49v-3c0-29 20-49 49-49h118c29 0 49 20 49 49v14c0 29 20 49 49 49h101"/>
+                    <path d="M0 204h130c29 0 49-20 49-49v-9c0-29 20-49 49-49h126"/>
+                    <circle cx="1" cy="22" r="2"/><circle cx="64" cy="130" r="2"/><circle cx="0" cy="204" r="2"/>
+                </svg>
+
+                <div class="carousel-controls" aria-label="Service carousel controls">
+                    <button class="carousel-arrow" type="button" data-direction="previous" aria-label="Previous services">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6"/></svg>
+                    </button>
+                    <button class="carousel-arrow" type="button" data-direction="next" aria-label="Next services">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="service-container" id="service-list" aria-label="Available car repair services">
+                <article class="service-card">
+                    <div class="service-image image-oil" role="img" aria-label="Close-up of automotive oil"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>Oil Changes</h2><span class="price">From ₹999</span></div>
+                        <p>Regular oil changes keep your engine running smoothly and extend its lifespan. We handle it quickly and efficiently.</p>
+                        <button class="book-btn" data-service="Oil Change" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image image-brakes" role="img" aria-label="Close-up of a vehicle brake disc"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>Brake Services</h2><span class="price">From ₹1,499</span></div>
+                        <p>Ensure your safety with comprehensive brake services, including inspections, pad replacements, and fluid checks.</p>
+                        <button class="book-btn" data-service="Brake Repair" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image image-engine" role="img" aria-label="Detailed car engine in a repair workshop"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>Engine Repair</h2><span class="price">From ₹2,999</span></div>
+                        <p>From minor fixes to major overhauls, our expert mechanics diagnose and repair engine issues to get you back on the road.</p>
+                        <button class="book-btn" data-service="Engine Repair" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image image-tyres" role="img" aria-label="Car tyre tread inspected by a mechanic"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>Tyre Services</h2><span class="price">From ₹499</span></div>
+                        <p>Get back on the road with puncture repairs, pressure checks, and dependable tyre inspections.</p>
+                        <button class="book-btn" data-service="Tyre Repair" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image image-battery" role="img" aria-label="Car battery being checked by a technician"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>Battery Replacement</h2><span class="price">From ₹2,499</span></div>
+                        <p>Battery testing and replacement to help your vehicle start reliably in every season.</p>
+                        <button class="book-btn" data-service="Battery Replacement" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image image-general" role="img" aria-label="Mechanic servicing a vehicle"></div>
+                    <span class="service-icon" aria-hidden="true">↗</span>
+                    <div class="card-content">
+                        <div class="card-heading"><h2>General Service</h2><span class="price">From ₹1,999</span></div>
+                        <p>Complete vehicle inspection and routine maintenance to keep your car in its best condition.</p>
+                        <button class="book-btn" data-service="General Service" type="button">Book this service <span aria-hidden="true">↗</span></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="services.js"></script>
+</body>
+</html>
