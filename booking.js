@@ -1,3 +1,4 @@
+
 // Get the booking form
 const bookingForm = document.getElementById("bookingForm");
 
@@ -8,11 +9,11 @@ dateInput.setAttribute("min", today);
 
 // Handle form submission
 bookingForm.addEventListener("submit", function(event) {
-
     event.preventDefault();
 
     // Get customer and vehicle details
     const booking = {
+        bookingId: "CRB-" + Date.now(),
         name: document.getElementById("name").value,
         phone: document.getElementById("phone").value,
         email: document.getElementById("email").value,
@@ -38,9 +39,7 @@ bookingForm.addEventListener("submit", function(event) {
         JSON.stringify(bookings)
     );
 
-    alert("Booking details saved successfully!");
-
-    // Clear the form
-    bookingForm.reset();
-
+    // Open confirmation page for this booking
+    window.location.href =
+        "confirmation.html?id=" + encodeURIComponent(booking.bookingId);
 });
