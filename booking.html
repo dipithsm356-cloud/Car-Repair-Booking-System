@@ -1,0 +1,71 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Car Repair System</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <header>
+        <h2>Car Repair Booking System</h2>
+        <a href="index.html">Home</a>
+    </header>
+
+    <section class="booking-section">
+
+        <h1>Book Your Appointment</h1>
+        <p>Schedule your car repair and maintenance service easily.</p>
+
+        <form id="bookingForm">
+
+            <label for="name">Customer Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter 10-digit phone number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="car">Car Model</label>
+            <input type="text" id="car" placeholder="Enter car model" required>
+
+            <label for="vehicle">Vehicle Registration Number</label>
+            <input type="text" id="vehicle" placeholder="Enter vehicle number" required>
+
+            <label for="service">Select Service</label>
+            <select id="service" required>
+                <option value="">Choose a service</option>
+                <option value="General Service">General Car Service</option>
+                <option value="Engine Repair">Engine Repair</option>
+                <option value="Brake Repair">Brake Repair</option>
+                <option value="Oil Change">Oil Change</option>
+                <option value="Battery Replacement">Battery Replacement</option>
+                <option value="Tyre Repair">Tyre Repair</option>
+            </select>
+
+            <label for="date">Booking Date</label>
+            <input type="date" id="date" required>
+
+            <label for="time">Preferred Drop-off Time</label>
+            <input type="time" id="time" min="09:00" max="20:00" required>
+
+            <label for="problem">Describe Your Problem</label>
+            <textarea id="problem" placeholder="Describe your car problem"></textarea>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+    </section>
+
+    <script src="booking.js"></script>
+
+</body>
+</html>
+```
